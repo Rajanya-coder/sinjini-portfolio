@@ -144,7 +144,7 @@ function ProfilePhoto({ large = false }) {
   return <div className={large ? "portrait portrait-large" : "portrait"}>
     <img src="/profile.png" alt="Portrait of Sinjini Rajguru" onError={(e) => { e.currentTarget.style.display = "none"; e.currentTarget.nextSibling.style.display = "grid"; }}/>
     <div className="portrait-fallback"><span>SR</span><small>Add profile.jpg</small></div>
-    <span className="portrait-sparkle"><Sparkles size={18}/></span>
+    
   </div>;
 }
 
@@ -181,8 +181,8 @@ function Home() {
       <motion.div className="hero-art" initial={{ opacity: 0, scale: .94 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: .6 }}>
         <div className="hero-blob blob-one"/><div className="hero-blob blob-two"/>
         <div className="hero-photo-card glass"><ProfilePhoto large/><div className="photo-caption"><span>HELLO, I'M SINJINI</span><b>Curious mind. Analytical approach.</b></div></div>
-        <div className="float-card float-card-top glass"><span className="float-icon"><BarChart3 size={17}/></span><div><b>Data to insight</b><small>One question at a time</small></div></div>
-        <div className="float-card float-card-bottom glass"><span className="float-icon purple"><BrainCircuit size={17}/></span><div><b>Machine learning</b><small>Build · Evaluate · Improve</small></div></div>
+        <div className="float-card float-card-top glass"><span className="float-icon"><BarChart3 size={17}/></span></div>
+        <div className="float-card float-card-bottom glass"><span className="float-icon purple"><BrainCircuit size={17}/></span></div>
       </motion.div>
       <a className="scroll-cue" href="#featured"><ArrowDown size={15}/> SCROLL TO EXPLORE</a>
     </section>
